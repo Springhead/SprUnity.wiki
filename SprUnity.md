@@ -1,2 +1,0 @@
-* Overview
-* Get Started
